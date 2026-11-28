@@ -226,7 +226,7 @@ const MyNovel = () => {
                 {t("description")}
               </h2>
               <div className="relative bg-base-200 rounded-2xl p-4 pr-6 text-lg">
-                <div className="bg-base-200 p-2 leading-3 whitespace-pre-wrap wrap-break-word">
+                <div className="bg-base-200 p-2 leading-7 whitespace-pre-wrap wrap-break-word">
                   {novel.description}
                 </div>
                 <div className="absolute top-2 right-2">
