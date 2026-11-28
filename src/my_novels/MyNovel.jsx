@@ -222,8 +222,13 @@ const MyNovel = () => {
               </div>
 
               {/* Description */}
-              <div className="relative bg-base-200 mt-4 p-4 pr-6 text-lg">
-                <div className="">{novel.description}</div>
+              <h2 className="text-xl font-bold md-2 mt-4">
+                {t("description")}
+              </h2>
+              <div className="relative bg-base-200 rounded-2xl p-4 pr-6 text-lg">
+                <div className="bg-base-200 p-2 leading-7 whitespace-pre-wrap wrap-break-word">
+                  {novel.description}
+                </div>
                 <div className="absolute top-2 right-2">
                   {isUpdatingDescription ? (
                     <span className="loading loading-spinner loading-lg size-5 opacity-60"></span>
